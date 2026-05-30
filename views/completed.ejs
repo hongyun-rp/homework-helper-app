@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Completed Tasks</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="phone">
+    <header class="header">
+      <h1>Completed Tasks</h1>
+    </header>
+
+    <section class="task-list completed-list">
+      <% if (tasks.length === 0) { %>
+        <p class="empty">No completed tasks yet.</p>
+      <% } %>
+
+      <% tasks.forEach(task => { %>
+        <article class="completed-card">
+          <span class="check">✓</span>
+          <div>
+            <h2><%= task.title %></h2>
+            <p><%= task.subject %> - <%= task.dueDate %></p>
+          </div>
+        </article>
+      <% }) %>
+    </section>
+
+    <a class="bottom-button" href="/">Back to Home</a>
+  </main>
+</body>
+</html>

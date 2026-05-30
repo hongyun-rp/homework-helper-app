@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Add Homework</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="phone">
+    <header class="header row-header">
+      <a class="back" href="/">←</a>
+      <h1>Add Homework</h1>
+    </header>
+
+    <form class="form" action="/add" method="POST">
+      <label for="title">Homework title</label>
+      <input type="text" id="title" name="title" placeholder="e.g. English essay" required>
+
+      <label for="subject">Subject</label>
+      <input type="text" id="subject" name="subject" placeholder="e.g. English" required>
+
+      <label for="dueDate">Due date</label>
+      <input type="text" id="dueDate" name="dueDate" placeholder="e.g. Monday" required>
+
+      <button type="submit" class="save-button">Save Homework</button>
+    </form>
+  </main>
+</body>
+</html>

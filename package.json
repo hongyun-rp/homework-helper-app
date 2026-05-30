@@ -1,0 +1,17 @@
+{
+  "name": "homework-helper-app",
+  "version": "1.0.0",
+  "description": "Simple Homework Helper web app using Express, EJS, GET/POST, and an in-memory array.",
+  "main": "app.js",
+  "scripts": {
+    "start": "node app.js",
+    "dev": "nodemon app.js"
+  },
+  "dependencies": {
+    "ejs": "^3.1.10",
+    "express": "^4.19.2"
+  },
+  "devDependencies": {
+    "nodemon": "^3.1.4"
+  }
+}

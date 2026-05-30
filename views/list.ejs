@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Homework List</title>
+  <link rel="stylesheet" href="/css/style.css">
+</head>
+<body>
+  <main class="phone">
+    <header class="header row-header">
+      <a class="back" href="/">←</a>
+      <h1>Homework List</h1>
+    </header>
+
+    <section class="task-list">
+      <% if (tasks.length === 0) { %>
+        <p class="empty">No homework tasks yet.</p>
+      <% } %>
+
+      <% tasks.forEach(task => { %>
+        <article class="task-card">
+          <h2><%= task.title %></h2>
+          <p>Subject: <%= task.subject %></p>
+          <p>Due: <%= task.dueDate %></p>
+
+          <div class="task-actions">
+            <form action="/complete/<%= task.id %>" method="POST">
+              <button type="submit">Done</button>
+            </form>
+            <form action="/delete/<%= task.id %>" method="POST">
+              <button type="submit" class="delete">Delete</button>
+            </form>
+          </div>
+        </article>
+      <% }) %>
+    </section>
+  </main>
+</body>
+</html>
